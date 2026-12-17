@@ -10,62 +10,140 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="stars" aria-hidden="true"></div>
   <div class="speed-lines" aria-hidden="true"></div>
+
   <div class="hud">
     <button class="hud-logo" data-go="intro">JY // PORTFOLIO</button>
-    <div class="hud-status"><i></i><span id="sceneLabel">INTRO</span></div>
+    <div class="hud-status">
+      <i></i>
+      <span id="sceneLabel">INTRO</span>
+    </div>
     <button class="soundless" id="motionToggle" type="button">MOTION ON</button>
   </div>
 
   <main class="universe" id="universe">
+
+    <!-- INTRO -->
     <section class="scene active" data-scene="intro">
       <div class="tunnel" aria-hidden="true"></div>
+
       <div class="scene-inner intro-inner">
         <p class="kicker">BACKEND DEVELOPER · 2026</p>
-        <h1>데이터를 기능으로 연결하는<br><span>백엔드 개발자 고종엽</span></h1>
-        <p class="lead">Java와 Spring Boot를 기반으로 외부 API 연동, 데이터 가공, 사용자별 저장 기능, AWS 배포를 경험했습니다.</p>
+
+        <h1>
+          데이터를 기능으로 연결하는<br>
+          <span>백엔드 개발자 고종엽</span>
+        </h1>
+
+        <p class="lead">
+          Java와 Spring Boot를 기반으로 외부 API 연동,
+          데이터 가공, 사용자별 저장 기능, AWS 배포를 경험했습니다.
+          또한 AI 영상 인식과 임베디드 시스템을 연동하여
+          소프트웨어와 하드웨어를 연결하는 프로젝트를 수행했습니다.
+        </p>
+
         <div class="intro-actions">
-          <button class="portal-btn primary" data-go="profile">PORTFOLIO START <b>↗</b></button>
-          <a class="portal-btn" href="https://github.com/rhwhduq" target="_blank" rel="noreferrer">GITHUB</a>
+          <button class="portal-btn primary" data-go="profile">
+            PORTFOLIO START <b>↗</b>
+          </button>
+
+          <a class="portal-btn"
+             href="https://github.com/rhwhduq"
+             target="_blank"
+             rel="noreferrer">GITHUB</a>
         </div>
       </div>
-      <div class="scene-index">01 / 06</div>
+
+      <div class="scene-index">01 / 07</div>
     </section>
 
+
+    <!-- PROFILE -->
     <section class="scene" data-scene="profile">
-      <div class="corridor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="corridor" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </div>
+
       <div class="scene-inner">
+
         <p class="kicker">PROFILE MODULE</p>
         <h2>소개와 경험</h2>
+
         <div class="profile-layout">
+
           <article class="glass profile-copy">
             <h3>사용자가 실제로 쓰는 흐름을 구현합니다.</h3>
-            <p>인덕대학교 메카트로닉스 관련 전공을 이수했고, <strong>AI 에이전트 클라우드·보안코딩 개발자 양성 과정</strong>을 9개월간 수료했습니다.</p>
-            <p>API 요청부터 응답 가공, DB 저장, 화면 출력과 배포까지 전체 흐름을 직접 경험했습니다.</p>
+
+            <p>
+              인덕대학교 메카트로닉스 관련 전공을 이수했고,
+              <strong>AI 에이전트 클라우드·보안코딩 개발자 양성 과정</strong>을
+              9개월간 수료했습니다.
+            </p>
+
+            <p>
+              API 요청부터 응답 가공, DB 저장,
+              화면 출력과 배포까지 전체 흐름을 직접 경험했습니다.
+            </p>
+
+            <p>
+              AI 영상 인식, 웹 서버, 시리얼 통신,
+              임베디드 시스템을 연동하여
+              실제 하드웨어를 제어하는 시스템을 구현했습니다.
+            </p>
           </article>
+
           <div class="achievement-grid">
-            <article class="metric"><b>9개월</b><span>개발자 양성 과정 수료</span></article>
-            <article class="metric award"><b>대상</b><span>인덕대학교 스터디 그룹 대회</span></article>
-            <article class="metric"><b>전자기능사</b><span>국가기술자격</span></article>
-            <article class="metric"><b>ACU</b><span>보유 자격증</span></article>
+
+            <article class="metric">
+              <b>9개월</b>
+              <span>개발자 양성 과정 수료</span>
+            </article>
+
+            <article class="metric award">
+              <b>대상</b>
+              <span>인덕대학교 스터디 그룹 대회</span>
+            </article>
+
+            <article class="metric">
+              <b>전자기능사</b>
+              <span>국가기술자격</span>
+            </article>
+
+            <article class="metric">
+              <b>ACU</b>
+              <span>보유 자격증</span>
+            </article>
+
           </div>
         </div>
+
         <div class="scene-actions">
           <button class="portal-btn" data-go="intro">← BACK</button>
           <button class="portal-btn primary" data-go="hub">PROJECT HUB →</button>
         </div>
+
       </div>
-      <div class="scene-index">02 / 06</div>
+
+      <div class="scene-index">02 / 07</div>
     </section>
 
+
+    <!-- PROJECT HUB -->
     <section class="scene" data-scene="hub">
+
       <div class="radar" aria-hidden="true"><span></span></div>
+
       <div class="scene-inner">
+
         <p class="kicker">PROJECT CONTROL HUB</p>
         <h2>프로젝트를 선택하세요.</h2>
+
         <div class="project-hub">
+
           <button class="project-gate gate-blue" data-go="ai">
             <span class="gate-no">PROJECT 01</span>
             <strong>AI.MATCH</strong>
@@ -73,6 +151,7 @@
             <p>스포츠 뉴스 API · 필터링 · 스크랩 · 공유</p>
             <i>ENTER MODULE →</i>
           </button>
+
           <button class="project-gate gate-green" data-go="care">
             <span class="gate-no">PROJECT 02</span>
             <strong>서울 케어넥트</strong>
@@ -80,178 +159,341 @@
             <p>관리자 페이지 · API 수집 현황 · 오류·신고 관리</p>
             <i>ENTER MODULE →</i>
           </button>
+
+          <button class="project-gate gate-purple" data-go="marshalling">
+            <span class="gate-no">PROJECT 03</span>
+            <strong>AI Aircraft Marshalling</strong>
+            <small>AI 기반 항공기 유도 수신호 제어 시스템</small>
+            <p>AI 영상 인식 · 웹 서버 · 시리얼 통신 · 하드웨어 제어</p>
+            <i>ENTER MODULE →</i>
+          </button>
+
         </div>
+
         <div class="scene-actions">
           <button class="portal-btn" data-go="profile">← PROFILE</button>
           <button class="portal-btn" data-go="skills">SKILLS →</button>
         </div>
+
       </div>
-      <div class="scene-index">03 / 06</div>
+
+      <div class="scene-index">03 / 07</div>
     </section>
 
+
+    <!-- PROJECT 01 -->
     <section class="scene project-scene blue-zone" data-scene="ai">
+
       <div class="project-light" aria-hidden="true"></div>
+
       <div class="scene-inner project-inner">
+
         <div class="project-head">
+
           <div>
             <p class="kicker">PROJECT 01 · COMPLETED</p>
             <h2>AI.MATCH</h2>
-            <p class="project-sub">야구·축구·LOL 경기 정보, 실시간 중계, AI 승부예측, 커뮤니티와 스포츠 뉴스를 제공하는 통합 플랫폼</p>
+
+            <p class="project-sub">
+              야구·축구·LOL 경기 정보, 실시간 중계,
+              AI 승부예측, 커뮤니티와 스포츠 뉴스를 제공하는 통합 플랫폼
+            </p>
           </div>
+
           <div class="head-links">
-            <a href="http://43.201.107.175:9090" target="_blank" rel="noreferrer">LIVE ↗</a>
-            <a href="https://github.com/Clutch-team-project/Sports-predict-live" target="_blank" rel="noreferrer">GITHUB ↗</a>
+            <a href="http://43.201.107.175:9090"
+               target="_blank" rel="noreferrer">LIVE ↗</a>
+
+            <a href="https://github.com/Clutch-team-project/Sports-predict-live"
+               target="_blank" rel="noreferrer">GITHUB ↗</a>
           </div>
+
         </div>
 
         <div class="project-console">
+
           <div class="project-screen">
-            <img id="aiMainImage" src="assets/ai-main.png" alt="AI.MATCH 메인 화면">
+
+            <img id="aiMainImage"
+                 src="assets/ai-main.png"
+                 alt="AI.MATCH 메인 화면">
+
             <div class="screen-tabs ai-tabs">
+
               <button class="active"
                       data-img="assets/ai-main.png"
                       data-title="메인 대시보드"
                       data-desc="AI 예측 피드, 오늘의 경기, 승부예측 랭킹과 주요 뉴스를 한 화면에서 제공해 서비스 핵심 기능으로 빠르게 이동할 수 있습니다."
                       data-points="AI 예측 현황|오늘의 경기·랭킹|주요 뉴스 노출">MAIN</button>
+
               <button
                       data-img="assets/ai-schedule.png"
                       data-title="종목별 경기 일정"
                       data-desc="날짜와 종목을 기준으로 예정·진행·종료 경기를 조회하고, 종료된 경기의 기록 화면으로 이동할 수 있습니다."
                       data-points="주간 날짜 이동|KBO·K리그·LCK 필터|경기 상태·스코어">SCHEDULE</button>
+
               <button
                       data-img="assets/ai-news.png"
                       data-title="스포츠 뉴스 목록"
                       data-desc="네이버 검색 API로 수집한 스포츠 뉴스를 종목과 정렬 조건에 맞춰 제공하고, 로그인 사용자는 기사별 스크랩을 등록하거나 해제할 수 있습니다."
                       data-points="종목별 뉴스 필터|최신순·인기순·스크랩 조회|사용자별 저장·해제">NEWS</button>
+
               <button
                       data-img="assets/ai-ranking.png"
                       data-title="팀 순위 및 시즌 기록"
                       data-desc="K리그 팀별 승점, 승·무·패, 득실차와 최근 5경기 흐름을 표 형태로 제공해 팀 성적을 비교할 수 있습니다."
                       data-points="승점 기준 정렬|득점·실점·득실차|최근 경기 흐름">RANKING</button>
+
               <button
                       data-img="assets/ai-board.png"
                       data-title="커뮤니티 게시판"
                       data-desc="자유·분석·응원·예측후기 카테고리와 검색, 정렬, 페이징을 제공하며 AI 세이프봇으로 부적절한 게시물을 처리합니다."
                       data-points="카테고리·검색|최신순·조회순·좋아요순|AI 세이프봇">BOARD</button>
+
               <button
                       data-img="assets/ai-admin.png"
                       data-title="관리자 경기 진행 제어"
                       data-desc="관리자가 경기 시작·일시정지·재개·종료를 제어하고, 스코어·타석 결과·주자 상황·수동 이벤트를 실시간으로 반영합니다."
                       data-points="경기 상태 제어|스코어·이벤트 입력|사용자 화면 미리보기">ADMIN</button>
+
             </div>
+
             <div class="screen-explainer" aria-live="polite">
+
               <div>
                 <span>SCREEN GUIDE</span>
                 <h3 id="aiScreenTitle">메인 대시보드</h3>
-                <p id="aiScreenDesc">AI 예측 피드, 오늘의 경기, 승부예측 랭킹과 주요 뉴스를 한 화면에서 제공해 서비스 핵심 기능으로 빠르게 이동할 수 있습니다.</p>
+
+                <p id="aiScreenDesc">
+                  AI 예측 피드, 오늘의 경기, 승부예측 랭킹과 주요 뉴스를
+                  한 화면에서 제공해 서비스 핵심 기능으로 빠르게 이동할 수 있습니다.
+                </p>
               </div>
+
               <ul id="aiScreenPoints">
                 <li>AI 예측 현황</li>
                 <li>오늘의 경기·랭킹</li>
                 <li>주요 뉴스 노출</li>
               </ul>
+
             </div>
           </div>
+
           <div class="project-data">
-            <div class="data-row"><b>기간</b><span>2026.05.06 — 2026.06.26</span></div>
-            <div class="data-row"><b>형태</b><span>4인 팀 프로젝트</span></div>
-            <div class="data-row"><b>담당</b><span>뉴스 기능 설계·구현</span></div>
-            <h3>내 담당 · 뉴스 기능</h3>
-            <ul class="owner-list">
-              <li><b>네이버 검색 API 연동</b><span>종목별 검색어와 정렬 조건으로 API를 호출하고 title, description, link, originallink, pubDate를 서비스 데이터로 가공했습니다.</span></li>
-              <li><b>뉴스 수집·저장 흐름</b><span>JSON 응답을 DTO와 Entity 구조에 매핑하고, 기사 링크와 식별값을 기준으로 기존 데이터를 확인해 중복 저장을 방지했습니다.</span></li>
-              <li><b>필터링·검색·정렬</b><span>전체·축구·야구·LOL 종목 필터와 제목·내용 검색, 최신순·오래된순·인기순 정렬을 조합하도록 구현했습니다.</span></li>
-              <li><b>종목 자동 필터</b><span>축구·야구·LOL 페이지에서 뉴스로 진입하면 해당 종목 조건이 자동 유지되도록 해 검색 단계를 줄였습니다.</span></li>
-              <li><b>사용자별 스크랩</b><span>사용자 ID와 뉴스 ID를 기준으로 중복 여부를 검사하고, ON/OFF 방식으로 저장과 해제를 즉시 처리했습니다.</span></li>
-              <li><b>SNS 공유·원문 이동</b><span>상세 페이지 URL 복사, X·Facebook 공유 주소 생성, originallink 기반 언론사 원문 이동을 연결했습니다.</span></li>
-              <li><b>예외 처리</b><span>이미지·설명·원문 링크 누락, 외부 이미지 로딩 실패, Clipboard API 실패 상황에서 대체값과 안내 메시지를 제공했습니다.</span></li>
-              <li><b>배포 환경 검증</b><span>로컬 DB와 AWS RDS의 데이터 차이, 뉴스 미출력과 이미지 오류를 로그와 DB 상태를 기준으로 점검했습니다.</span></li>
-            </ul>
-            <div class="news-flow">
-              <span>API 요청</span><i>→</i><span>응답 가공</span><i>→</i><span>DB 저장</span><i>→</i><span>필터·스크랩·공유</span>
+
+            <div class="data-row">
+              <b>기간</b>
+              <span>2026.05.06 — 2026.06.26</span>
             </div>
+
+            <div class="data-row">
+              <b>형태</b>
+              <span>4인 팀 프로젝트</span>
+            </div>
+
+            <div class="data-row">
+              <b>담당</b>
+              <span>뉴스 기능 설계·구현</span>
+            </div>
+
+            <h3>내 담당 · 뉴스 기능</h3>
+
+            <ul class="owner-list">
+
+              <li>
+                <b>네이버 검색 API 연동</b>
+                <span>종목별 검색어와 정렬 조건으로 API를 호출하고 title, description, link, originallink, pubDate를 서비스 데이터로 가공했습니다.</span>
+              </li>
+
+              <li>
+                <b>뉴스 수집·저장 흐름</b>
+                <span>JSON 응답을 DTO와 Entity 구조에 매핑하고, 기사 링크와 식별값을 기준으로 기존 데이터를 확인해 중복 저장을 방지했습니다.</span>
+              </li>
+
+              <li>
+                <b>필터링·검색·정렬</b>
+                <span>전체·축구·야구·LOL 종목 필터와 제목·내용 검색, 최신순·오래된순·인기순 정렬을 조합하도록 구현했습니다.</span>
+              </li>
+
+              <li>
+                <b>종목 자동 필터</b>
+                <span>축구·야구·LOL 페이지에서 뉴스로 진입하면 해당 종목 조건이 자동 유지되도록 해 검색 단계를 줄였습니다.</span>
+              </li>
+
+              <li>
+                <b>사용자별 스크랩</b>
+                <span>사용자 ID와 뉴스 ID를 기준으로 중복 여부를 검사하고, ON/OFF 방식으로 저장과 해제를 즉시 처리했습니다.</span>
+              </li>
+
+              <li>
+                <b>SNS 공유·원문 이동</b>
+                <span>상세 페이지 URL 복사, X·Facebook 공유 주소 생성, originallink 기반 언론사 원문 이동을 연결했습니다.</span>
+              </li>
+
+              <li>
+                <b>예외 처리</b>
+                <span>이미지·설명·원문 링크 누락, 외부 이미지 로딩 실패, Clipboard API 실패 상황에서 대체값과 안내 메시지를 제공했습니다.</span>
+              </li>
+
+              <li>
+                <b>배포 환경 검증</b>
+                <span>로컬 DB와 AWS RDS의 데이터 차이, 뉴스 미출력과 이미지 오류를 로그와 DB 상태를 기준으로 점검했습니다.</span>
+              </li>
+
+            </ul>
+
+            <div class="news-flow">
+              <span>API 요청</span>
+              <i>→</i>
+              <span>응답 가공</span>
+              <i>→</i>
+              <span>DB 저장</span>
+              <i>→</i>
+              <span>필터·스크랩·공유</span>
+            </div>
+
             <div class="test-box">
               <span>TEST ACCOUNT</span>
-              <p><b>관리자</b> admin / asdf1234</p>
-              <p><b>일반 사용자</b> user01 / asdf1234</p>
+              <p>테스트 계정 정보는 요청 시 제공</p>
             </div>
+
           </div>
         </div>
+
         <div class="scene-actions">
           <button class="portal-btn" data-go="hub">← PROJECT HUB</button>
           <button class="portal-btn primary" data-go="care">NEXT PROJECT →</button>
         </div>
+
       </div>
-      <div class="scene-index">04 / 06</div>
+
+      <div class="scene-index">04 / 07</div>
     </section>
 
+
+    <!-- PROJECT 02 -->
     <section class="scene project-scene green-zone" data-scene="care">
+
       <div class="project-light" aria-hidden="true"></div>
+
       <div class="scene-inner project-inner">
+
         <div class="project-head">
+
           <div>
             <p class="kicker">PROJECT 02 · TEAM PROJECT</p>
             <h2>서울 케어넥트</h2>
-            <p class="project-sub">중장년층과 고령층이 복지·정책 정보를 쉽게 찾을 수 있도록 제공하는 공공정보 서비스</p>
+
+            <p class="project-sub">
+              중장년층과 고령층이 복지·정책 정보를
+              쉽게 찾을 수 있도록 제공하는 공공정보 서비스
+            </p>
           </div>
+
           <div class="head-links">
-            <a href="http://54.116.146.137/" target="_blank" rel="noreferrer">LIVE ↗</a>
-            <a href="https://github.com/jiho031/seoul-careconnect" target="_blank" rel="noreferrer">GITHUB ↗</a>
+            <a href="http://54.116.146.137/"
+               target="_blank" rel="noreferrer">LIVE ↗</a>
+
+            <a href="https://github.com/jiho031/seoul-careconnect"
+               target="_blank" rel="noreferrer">GITHUB ↗</a>
           </div>
+
         </div>
 
         <div class="care-console">
+
           <div class="care-screen">
-            <img id="careMainImage" src="assets/care-main.png" alt="서울 케어넥트 메인 화면">
+
+            <img id="careMainImage"
+                 src="assets/care-main.png"
+                 alt="서울 케어넥트 메인 화면">
+
             <div class="screen-tabs care-tabs">
-              <button class="active" data-care-img="assets/care-main.png"
+
+              <button class="active"
+                      data-care-img="assets/care-main.png"
                       data-care-title="사용자 메인 화면"
                       data-care-desc="검색 조건과 AI 신청 도우미를 통해 중장년층 사용자가 정책을 쉽게 찾고 신청 준비 과정을 확인할 수 있습니다."
                       data-care-points="통합 정책 검색|인기·마감 임박 정책|AI 신청 도우미">MAIN</button>
-              <button data-care-img="assets/care-dashboard.png"
+
+              <button
+                      data-care-img="assets/care-dashboard.png"
                       data-care-title="관리자 대시보드"
                       data-care-desc="전체 정책, 활성 API, 회원과 최근 수집 결과를 요약하고 우선 처리 항목과 관리자 활동을 한 화면에서 확인합니다."
                       data-care-points="운영 지표 요약|우선 처리 큐|최근 활동·공지">DASHBOARD</button>
-              <button data-care-img="assets/care-api.png"
+
+              <button
+                      data-care-img="assets/care-api.png"
                       data-care-title="API 수집 현황"
                       data-care-desc="연동 API별 상태와 최근 수집 결과를 확인하고, 개별 재수집과 전체 수집을 실행하며 로그를 추적합니다."
                       data-care-points="연동 상태 확인|수동 재수집|최근 수집 로그">API</button>
-              <button data-care-img="assets/care-error.png"
+
+              <button
+                      data-care-img="assets/care-error.png"
                       data-care-title="정책 오류 관리"
                       data-care-desc="필수값 누락, 기관 오류, URL 오류와 사용자 신고에서 발생한 정책 예외를 검색하고 처리 상태를 관리합니다."
                       data-care-points="오류 유형 필터|정책별 처리|자동 분류 기준">ERROR</button>
-              <button data-care-img="assets/care-ai.png"
+
+              <button
+                      data-care-img="assets/care-ai.png"
                       data-care-title="AI 정책 요약 관리"
                       data-care-desc="자동 생성된 쉬운 설명과 신청 준비 요약을 검토하고, 품질이 낮거나 잘못 생성된 항목을 수정·재생성합니다."
                       data-care-points="생성 현황 확인|요약 검토·재생성|품질 기준 관리">AI SUMMARY</button>
-              <button data-care-img="assets/care-report.png"
+
+              <button
+                      data-care-img="assets/care-report.png"
                       data-care-title="사용자 신고 관리"
                       data-care-desc="정책 정보 오류, 기관·링크 오류, 누락 정책 신고를 접수하고 검토·처리 완료 단계로 관리합니다."
                       data-care-points="신고 검색·분류|접수·검토·완료|정책 오류 연계">REPORT</button>
-              <button data-care-img="assets/care-policy.png"
+
+              <button
+                      data-care-img="assets/care-policy.png"
                       data-care-title="정책 관리"
                       data-care-desc="등록된 정책을 검색·필터링하고 공개 상태, 검수 대기, 숨김·마감 상태를 관리하며 수동 등록 화면으로 이동합니다."
                       data-care-points="정책 검색·필터|공개·숨김 상태 관리|수동 등록·수정">POLICY</button>
+
             </div>
+
             <div class="screen-explainer care-explainer" aria-live="polite">
+
               <div>
                 <span>SCREEN GUIDE</span>
                 <h3 id="careScreenTitle">사용자 메인 화면</h3>
-                <p id="careScreenDesc">검색 조건과 AI 신청 도우미를 통해 중장년층 사용자가 정책을 쉽게 찾고 신청 준비 과정을 확인할 수 있습니다.</p>
+
+                <p id="careScreenDesc">
+                  검색 조건과 AI 신청 도우미를 통해 중장년층 사용자가
+                  정책을 쉽게 찾고 신청 준비 과정을 확인할 수 있습니다.
+                </p>
               </div>
+
               <ul id="careScreenPoints">
                 <li>통합 정책 검색</li>
                 <li>인기·마감 임박 정책</li>
                 <li>AI 신청 도우미</li>
               </ul>
+
             </div>
           </div>
 
           <div class="project-data">
-            <div class="data-row"><b>역할</b><span>관리자 페이지 전담</span></div>
-            <div class="data-row"><b>대상</b><span>중장년층·고령층</span></div>
-            <div class="data-row"><b>배포</b><span>54.116.146.137</span></div>
+
+            <div class="data-row">
+              <b>역할</b>
+              <span>관리자 페이지 전담</span>
+            </div>
+
+            <div class="data-row">
+              <b>대상</b>
+              <span>중장년층·고령층</span>
+            </div>
+
+            <div class="data-row">
+              <b>배포</b>
+              <span>54.116.146.137</span>
+            </div>
+
             <h3>주요 구현·설계</h3>
+
             <ul>
               <li>관리자 대시보드와 공통 관리자 UI 구성</li>
               <li>API 수집 상태·최근 수집 로그 화면</li>
@@ -260,76 +502,421 @@
               <li>정책 목록·수동 등록·수정·회원 관리</li>
               <li>SUPER_ADMIN 전용 권한 승인 화면</li>
             </ul>
+
             <div class="insight-box">
               <b>설계 원칙</b>
-              <p>정책 등록은 API 자동 수집을 기본으로 하고, 관리자는 수집 실패·필수값 누락·중복 후보·신고 등 예외 항목만 관리하도록 구성했습니다.</p>
+
+              <p>
+                정책 등록은 API 자동 수집을 기본으로 하고,
+                관리자는 수집 실패·필수값 누락·중복 후보·신고 등
+                예외 항목만 관리하도록 구성했습니다.
+              </p>
             </div>
+
             <div class="test-box care-test">
               <span>TEST ACCOUNT</span>
-              <p><b>일반 계정</b> user1@123 / admin12!</p>
-              <p><b>관리자 계정</b> admin1@123 / admin12!</p>
+              <p>테스트 계정 정보는 요청 시 제공</p>
             </div>
+
           </div>
         </div>
+
         <div class="scene-actions">
           <button class="portal-btn" data-go="ai">← AI.MATCH</button>
-          <button class="portal-btn primary" data-go="skills">SKILLS & CONTACT →</button>
+          <button class="portal-btn primary" data-go="marshalling">NEXT PROJECT →</button>
         </div>
+
       </div>
-      <div class="scene-index">05 / 06</div>
+
+      <div class="scene-index">05 / 07</div>
     </section>
 
+
+    <!-- PROJECT 03 -->
+    <section class="scene project-scene purple-zone" data-scene="marshalling">
+
+      <div class="project-light" aria-hidden="true"></div>
+
+      <div class="scene-inner project-inner">
+
+        <div class="project-head">
+
+          <div>
+            <p class="kicker">PROJECT 03 · SMART EMBEDDED SYSTEM</p>
+
+            <h2>AI Aircraft Marshalling System</h2>
+
+            <p class="project-sub">
+              AI 영상 인식과 임베디드 시스템을 결합한
+              실시간 항공기 유도 수신호 인식 및 제어 시스템
+            </p>
+          </div>
+
+          <div class="head-links">
+
+            <a href="https://youtu.be/NFcrvNmtpxY"
+               target="_blank"
+               rel="noreferrer">DEMO VIDEO ↗</a>
+
+            <a href="https://github.com/rhwhduq/AI-Aircraft-Marshalling-System"
+               target="_blank"
+               rel="noreferrer">GITHUB ↗</a>
+
+          </div>
+
+        </div>
+
+        <div class="marshalling-console">
+
+          <div class="marshalling-screen">
+
+            <div class="demo-video">
+
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/NFcrvNmtpxY"
+                title="AI Aircraft Marshalling System 시연 영상"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy">
+              </iframe>
+
+            </div>
+
+            <div class="screen-explainer marshalling-explainer">
+
+              <div>
+                <span>SYSTEM GUIDE</span>
+                <h3>AI 기반 실시간 수신호 인식</h3>
+
+                <p>
+                  웹캠으로 양손의 특징점을 추출하고,
+                  인식된 수신호를 Spring Boot 서버와
+                  아두이노를 통해 실제 하드웨어 동작으로 변환합니다.
+                </p>
+              </div>
+
+              <ul>
+                <li>MediaPipe 양손 특징점 인식</li>
+                <li>실시간 시리얼 통신</li>
+                <li>스텝모터 및 도트 매트릭스 제어</li>
+              </ul>
+
+            </div>
+
+            <div class="gesture-grid">
+
+              <article class="gesture-card">
+                <strong>Ⅱ</strong>
+                <b>ALIGN</b>
+                <span>정렬</span>
+              </article>
+
+              <article class="gesture-card">
+                <strong>←</strong>
+                <b>TURN LEFT</b>
+                <span>좌회전</span>
+              </article>
+
+              <article class="gesture-card">
+                <strong>→</strong>
+                <b>TURN RIGHT</b>
+                <span>우회전</span>
+              </article>
+
+              <article class="gesture-card">
+                <strong>✕</strong>
+                <b>EMERGENCY STOP</b>
+                <span>비상 정지 수신호</span>
+              </article>
+
+            </div>
+
+          </div>
+
+          <div class="project-data">
+
+            <div class="data-row">
+              <b>기간</b>
+              <span>2026.11 — 2026.12</span>
+            </div>
+
+            <div class="data-row">
+              <b>형태</b>
+              <span>인덕대학교 팀 프로젝트</span>
+            </div>
+
+            <div class="data-row">
+              <b>담당</b>
+              <span>웹 개발 및 임베디드 시스템 연동</span>
+            </div>
+
+            <div class="data-row">
+              <b>기술</b>
+              <span>Java · Spring Boot · MediaPipe · Arduino</span>
+            </div>
+
+            <h3>내 담당 · 주요 구현 기능</h3>
+
+            <ul class="owner-list">
+
+              <li>
+                <b>AI 기반 양손 인식</b>
+                <span>
+                  MediaPipe Hand Landmarker를 활용하여
+                  양손 기준 최대 42개의 특징점을 추출하고
+                  손가락의 형태와 방향을 분석했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>수신호 분류 알고리즘</b>
+                <span>
+                  정렬, 좌회전, 우회전, 비상 정지 수신호를 분류하고
+                  0.7초 이상 유지된 동작만 명령으로 확정하도록 구현했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>실시간 웹 대시보드</b>
+                <span>
+                  웹캠 영상, 손 특징점, 인식 결과,
+                  현재 수행 중인 동작과 통신 상태를
+                  실시간으로 확인할 수 있도록 구현했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>Spring Boot REST API</b>
+                <span>
+                  웹에서 인식한 수신호를 서버로 전달하고
+                  현재 동작과 비교하여 동일한 명령의
+                  중복 전송을 방지했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>시리얼 통신 연동</b>
+                <span>
+                  jSerialComm 라이브러리를 활용하여
+                  COM 포트 연결과 명령 전송 기능을 구현하고
+                  USB 시리얼 통신으로 아두이노 연동을 검증했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>임베디드 시스템 제어</b>
+                <span>
+                  Arduino Mega2560과 스텝모터 두 개,
+                  8×8 도트 매트릭스를 연동하여
+                  인식된 수신호를 실제 동작으로 표현했습니다.
+                </span>
+              </li>
+
+              <li>
+                <b>논블로킹 제어</b>
+                <span>
+                  micros 기반 제어 방식을 적용하여
+                  모터 구동 중에도 통신 수신과
+                  도트 매트릭스 출력이 이루어지도록 구성했습니다.
+                </span>
+              </li>
+
+            </ul>
+
+            <div class="news-flow marshalling-flow">
+              <span>Webcam</span>
+              <i>→</i>
+              <span>MediaPipe</span>
+              <i>→</i>
+              <span>Spring Boot</span>
+              <i>→</i>
+              <span>Arduino</span>
+            </div>
+
+            <div class="insight-box marshalling-insight">
+
+              <b>프로젝트 성과 및 개선 방향</b>
+
+              <p>
+                AI 영상 인식부터 웹 서버와 실제 하드웨어 제어까지
+                연결하는 통합 시스템을 구현했습니다.
+                네 가지 수신호의 동작을 USB 시리얼 통신으로 검증했습니다.
+              </p>
+
+              <p>
+                블루투스 무선 통신 검증과 인터럽트 기반
+                물리적 비상 정지 기능은 향후 개선 사항입니다.
+                본 시스템은 교육 및 기술 검증 목적의 프로토타입입니다.
+              </p>
+
+            </div>
+
+          </div>
+        </div>
+
+        <div class="scene-actions">
+          <button class="portal-btn" data-go="care">← CARECONNECT</button>
+          <button class="portal-btn primary" data-go="skills">SKILLS &amp; CONTACT →</button>
+        </div>
+
+      </div>
+
+      <div class="scene-index">06 / 07</div>
+    </section>
+
+
+    <!-- SKILLS & CONTACT -->
     <section class="scene" data-scene="skills">
-      <div class="core" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <div class="core" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </div>
+
       <div class="scene-inner">
+
         <p class="kicker">FINAL MODULE</p>
         <h2>기술 스택과 연락처</h2>
+
         <div class="final-grid">
+
           <div class="skill-panel glass">
-            <article><b>Backend</b><span>Java 21 · Spring Boot · Spring Data JPA · Spring Security · Thymeleaf</span></article>
-            <article><b>Data & API</b><span>Naver Search API · JSON Parsing · Jsoup · Python Crawler</span></article>
-            <article><b>Database</b><span>MariaDB · MySQL · AWS RDS</span></article>
-            <article><b>Frontend</b><span>HTML · CSS · JavaScript · AJAX</span></article>
-            <article><b>Infra & Tools</b><span>AWS EC2 · Linux · Gradle · GitHub · IntelliJ IDEA</span></article>
-            <article><b>Embedded</b><span>ATmega2560 · C Language</span></article>
+
+            <article>
+              <b>Backend</b>
+              <span>Java 21 · Spring Boot · Spring Data JPA · Spring Security · Thymeleaf</span>
+            </article>
+
+            <article>
+              <b>Data &amp; API</b>
+              <span>Naver Search API · JSON Parsing · Jsoup · Python Crawler · REST API</span>
+            </article>
+
+            <article>
+              <b>Database</b>
+              <span>MariaDB · MySQL · AWS RDS</span>
+            </article>
+
+            <article>
+              <b>Frontend</b>
+              <span>HTML · CSS · JavaScript · AJAX</span>
+            </article>
+
+            <article>
+              <b>AI &amp; Vision</b>
+              <span>MediaPipe · Hand Landmark Detection · Gesture Recognition</span>
+            </article>
+
+            <article>
+              <b>Infra &amp; Tools</b>
+              <span>AWS EC2 · Linux · Gradle · GitHub · IntelliJ IDEA</span>
+            </article>
+
+            <article>
+              <b>Embedded</b>
+              <span>ATmega2560 · Arduino Mega2560 · C/C++ · Stepper Motor · LED Dot Matrix</span>
+            </article>
+
+            <article>
+              <b>Communication</b>
+              <span>Serial Communication · UART · jSerialComm</span>
+            </article>
+
           </div>
+
           <div class="contact-panel">
+
             <p>CONTACT CHANNEL</p>
-            <a href="tel:01055049590"><small>PHONE</small><strong>010-5504-9590</strong></a>
-            <a href="mailto:diamon1250@gmail.com"><small>EMAIL</small><strong>diamon1250@gmail.com</strong></a>
-            <a href="https://github.com/rhwhduq" target="_blank" rel="noreferrer"><small>GITHUB</small><strong>github.com/rhwhduq</strong></a>
+
+            <a href="https://github.com/rhwhduq"
+               target="_blank"
+               rel="noreferrer">
+              <small>GITHUB</small>
+              <strong>github.com/rhwhduq</strong>
+            </a>
+
             <div class="youtube-links">
+
               <p>YOUTUBE PROJECTS</p>
+
+              <a class="youtube-project"
+                 href="https://youtu.be/NFcrvNmtpxY"
+                 target="_blank"
+                 rel="noreferrer">
+
+                <small>SMART EMBEDDED SYSTEM</small>
+                <strong>AI Aircraft Marshalling System ↗</strong>
+
+              </a>
+
               <button type="button" class="youtube-slot" disabled>
                 <small>ATmega2560 CHANNEL</small>
                 <strong>링크 추가 예정</strong>
               </button>
+
               <button type="button" class="youtube-slot" disabled>
                 <small>C LANGUAGE VIDEO</small>
                 <strong>링크 추가 예정</strong>
               </button>
+
             </div>
-            <blockquote>“외부 데이터가 들어와 저장되고, 다시 사용자 기능으로 연결되는 전체 흐름을 이해하는 개발자가 되겠습니다.”</blockquote>
+
+            <blockquote>
+              “외부 데이터가 들어와 저장되고, 사용자 기능과
+              실제 하드웨어 동작으로 연결되는 전체 흐름을
+              이해하는 개발자가 되겠습니다.”
+            </blockquote>
+
           </div>
         </div>
+
         <div class="scene-actions">
           <button class="portal-btn" data-go="hub">← PROJECT HUB</button>
           <button class="portal-btn primary" data-go="intro">RETURN TO START ↻</button>
         </div>
+
       </div>
-      <div class="scene-index">06 / 06</div>
+
+      <div class="scene-index">07 / 07</div>
     </section>
+
   </main>
 
+
+  <!-- SIDE NAVIGATION -->
   <nav class="route" aria-label="포트폴리오 장면 이동">
-    <button class="active" data-go="intro"><i></i><span>INTRO</span></button>
-    <button data-go="profile"><i></i><span>PROFILE</span></button>
-    <button data-go="hub"><i></i><span>PROJECTS</span></button>
-    <button data-go="ai"><i></i><span>AI.MATCH</span></button>
-    <button data-go="care"><i></i><span>CARECONNECT</span></button>
-    <button data-go="skills"><i></i><span>CONTACT</span></button>
+
+    <button class="active" data-go="intro">
+      <i></i><span>INTRO</span>
+    </button>
+
+    <button data-go="profile">
+      <i></i><span>PROFILE</span>
+    </button>
+
+    <button data-go="hub">
+      <i></i><span>PROJECTS</span>
+    </button>
+
+    <button data-go="ai">
+      <i></i><span>AI.MATCH</span>
+    </button>
+
+    <button data-go="care">
+      <i></i><span>CARECONNECT</span>
+    </button>
+
+    <button data-go="marshalling">
+      <i></i><span>MARSHALLING</span>
+    </button>
+
+    <button data-go="skills">
+      <i></i><span>CONTACT</span>
+    </button>
+
   </nav>
 
   <script src="script.js"></script>
+
 </body>
 </html>
